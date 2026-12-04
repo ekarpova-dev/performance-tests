@@ -1,0 +1,50 @@
+grpcio_get_operation_receipt.py
+  s_83b0481b92d209::t_845b51dd389435 5-71
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "0.0.70",
+  "base_commit_sha": "1f6ef019df44bd7ea4b2b2d29e66a3d98e84d285",
+  "prompts": {},
+  "sessions": {
+    "s_83b0481b92d209": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a228e4-2513-7501-b07a-4c8aee960094",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "ekarpova-dev <ekarpova@marfa-tech.com>",
+      "usage": [
+        {
+          "model": "gpt-6.1-sol",
+          "input_tokens": 49233,
+          "output_tokens": 1375,
+          "cache_read_tokens": 235648,
+          "cache_write_5m_tokens": 0,
+          "cache_write_1h_tokens": 0,
+          "assistant_messages": 8,
+          "turns": 4,
+          "ai_wall_ms": 41303,
+          "first_ts": "2026-11-29T20:24:42.430Z",
+          "last_ts": "2026-12-04T11:44:29.938Z",
+          "session_total_output_tokens": 2771
+        }
+      ],
+      "tools": [
+        {
+          "tool": "exec",
+          "model": "gpt-6.1-sol",
+          "calls": 5,
+          "result_chars": 18499,
+          "result_input_tokens": 5754,
+          "result_cache_write_5m_tokens": 0,
+          "result_cache_write_1h_tokens": 0,
+          "call_output_tokens": 834
+        }
+      ],
+      "accepted_lines": 67,
+      "overridden_lines": 0
+    }
+  },
+  "install_id": "7fdceea0-220d-421f-93ab-d23b8a5d4599"
+}
