@@ -1,0 +1,26 @@
+api_client_get_user.py
+  s_46db1e79a9d794::t_0b46f380dc21cb 1-18
+api_client_issue_physical_card.py
+  s_46db1e79a9d794::t_0b46f380dc21cb 1-31
+clients/http/gateway/client.py
+  s_46db1e79a9d794::t_7e7cd2e8eff746 1-6
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "0.0.70",
+  "base_commit_sha": "9ef640d944b809fe7da94604e6d8edd0eff87dff",
+  "prompts": {},
+  "sessions": {
+    "s_46db1e79a9d794": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a21d35-2d85-7ce3-8793-7d8ee4266cfd",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "ekarpova-dev <ekarpova@marfa-tech.com>",
+      "accepted_lines": 55,
+      "overridden_lines": 0
+    }
+  },
+  "install_id": "7fdceea0-220d-421f-93ab-d23b8a5d4599"
+}
