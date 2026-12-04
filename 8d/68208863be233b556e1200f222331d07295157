@@ -1,0 +1,22 @@
+clients/grpc/gateway/accounts/client.py
+  s_83b0481b92d209::t_e846a84a86b095 1-143
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "0.0.70",
+  "base_commit_sha": "8d68208863be233b556e1200f222331d07295157",
+  "prompts": {},
+  "sessions": {
+    "s_83b0481b92d209": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a228e4-2513-7501-b07a-4c8aee960094",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "ekarpova-dev <ekarpova@marfa-tech.com>",
+      "accepted_lines": 143,
+      "overridden_lines": 0
+    }
+  },
+  "install_id": "7fdceea0-220d-421f-93ab-d23b8a5d4599"
+}
