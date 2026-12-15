@@ -1,10 +1,14 @@
 from httpx import Response
+from locust.env import Environment
 
 from clients.http.client import HTTPClient
-from clients.http.gateway.client import build_gateway_http_client
+from clients.http.gateway.client import (
+    build_gateway_http_client,
+    build_gateway_locust_http_client,
+)
 from clients.http.gateway.documents.schema import (
-    GetTariffDocumentResponseSchema,
     GetContractDocumentResponseSchema,
+    GetTariffDocumentResponseSchema,
 )
 
 
@@ -57,3 +61,13 @@ def build_documents_gateway_http_client() -> DocumentsGatewayHTTPClient:
     :return: Готовый экземпляр DocumentsGatewayHTTPClient.
     """
     return DocumentsGatewayHTTPClient(client=build_gateway_http_client())
+
+
+def build_documents_gateway_locust_http_client(environment: Environment) -> DocumentsGatewayHTTPClient:
+    """
+    Создаёт клиент документов с HTTP-клиентом для сбора метрик Locust.
+
+    :param environment: Окружение Locust, в которое передаются метрики запросов.
+    :return: Экземпляр DocumentsGatewayHTTPClient с хуками сбора метрик.
+    """
+    return DocumentsGatewayHTTPClient(client=build_gateway_locust_http_client(environment))
