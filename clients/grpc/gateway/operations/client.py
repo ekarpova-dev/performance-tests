@@ -1,7 +1,11 @@
 from grpc import Channel
+from locust.env import Environment
 
 from clients.grpc.client import GRPCClient
-from clients.grpc.gateway.client import build_gateway_grpc_client
+from clients.grpc.gateway.client import (
+    build_gateway_grpc_client,
+    build_gateway_locust_grpc_client,
+)
 from contracts.services.gateway.operations.operations_gateway_service_pb2_grpc import (
     OperationsGatewayServiceStub,
 )
@@ -361,3 +365,16 @@ def build_operations_gateway_grpc_client() -> OperationsGatewayGRPCClient:
     :return: Готовый OperationsGatewayGRPCClient для работы с grpc-gateway.
     """
     return OperationsGatewayGRPCClient(channel=build_gateway_grpc_client())
+
+
+def build_operations_gateway_locust_grpc_client(environment: Environment) -> OperationsGatewayGRPCClient:
+    """
+    Создаёт клиент операций с gRPC-каналом для сбора метрик Locust.
+
+    Канал настроен через build_gateway_locust_grpc_client и содержит
+    LocustInterceptor, который передаёт метрики RPC-вызовов в Locust.
+
+    :param environment: Окружение Locust, в которое передаются метрики вызовов.
+    :return: Экземпляр OperationsGatewayGRPCClient с каналом для сбора метрик.
+    """
+    return OperationsGatewayGRPCClient(channel=build_gateway_locust_grpc_client(environment))
